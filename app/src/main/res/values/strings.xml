@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vietgādinājums</string>
+    <string name="add_reminder">Add reminder</string>
+    <string name="edit_reminder">Edit reminder</string>
+    <string name="no_reminders">No reminders yet.\n\nShare a note from Google Keep to this app, or tap + to make one.</string>
+    <string name="title_hint">Title — shows in the notification</string>
+    <string name="body_hint">Text…</string>
+    <string name="place_hint">Place name (optional)</string>
+    <string name="search_hint">Search address…</string>
+    <string name="search">Search</string>
+    <string name="search_empty">Type an address to search</string>
+    <string name="search_no_results">No place found</string>
+    <string name="search_failed">Search failed — check your internet</string>
+    <string name="tap_map_hint">Tap the map to choose a place</string>
+    <string name="my_location">Use my location</string>
+    <string name="radius">Radius: %1$d m</string>
+    <string name="trigger_label">When</string>
+    <string name="trigger_enter">When I arrive</string>
+    <string name="trigger_exit">When I leave</string>
+    <string name="trigger_both">When I arrive or leave</string>
+    <string name="repeat_label">Repeat every time (otherwise one-off)</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="close">Close</string>
+    <string name="cancel">Cancel</string>
+    <string name="saved">Saved</string>
+    <string name="reminder_gone">That reminder is gone</string>
+    <string name="need_title_body_place">Write a title and text, and tap the map to choose a place</string>
+    <string name="need_location_permission">Location permission is needed for the reminder to fire. Grant it in Settings.</string>
+    <string name="open_settings">Open settings</string>
+    <string name="location_permission_why">Location is used only on this phone to notice when you arrive at / leave the place you picked. Nothing is sent anywhere — the app works offline.</string>
+    <string name="background_location_why">For the reminder to work in the background, choose “Allow all the time” for location. Without it Android will not wake the app when you arrive.</string>
+    <string name="one_off">One-off</string>
+    <string name="repeats">Repeats</string>
+    <string name="place">Place: %1$s · %2$d m</string>
+</resources>
